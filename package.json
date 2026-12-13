@@ -7,7 +7,7 @@
     "build": "npm run build --prefix apps/web",
     "start": "npm run start --prefix apps/web",
     "lint": "npm run lint --prefix apps/web",
-    "test": "npm run test:calculators --prefix apps/web"
+    "test": "npm run test:calculators --prefix apps/web && npm run test:blog --prefix apps/web"
   },
   "workspaces": [
     "apps/*"

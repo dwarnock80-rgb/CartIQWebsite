@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { calculateBudget, calculateSavings, compareUnitPrices } from '../src/lib/calculators.js';
+import { calculateBudget, calculateSavings, compareUnitPrices, calculateFoodInflation } from '../src/lib/calculators.js';
 
 const closeTo = (actual, expected, tolerance = 0.005) => assert.ok(Math.abs(actual - expected) <= tolerance, `${actual} should be close to ${expected}`);
 
@@ -37,3 +37,11 @@ closeTo(monthlyBudget.difference.weekly, 11.538462);
 closeTo(monthlyBudget.difference.annual, 600);
 
 console.log('Calculator formula tests passed.');
+
+closeTo(calculateFoodInflation(80, 86.5).percent, 8.125);
+closeTo(calculateFoodInflation(80, 72).percent, -10);
+closeTo(calculateFoodInflation(80, 0).percent, -100);
+assert.equal(calculateFoodInflation(80, 80).percent, 0);
+assert.throws(() => calculateFoodInflation(0, 80), /greater than zero/);
+assert.throws(() => calculateFoodInflation(80, -1), /non-negative/);
+assert.throws(() => calculateFoodInflation(NaN, 80), /greater than zero/);

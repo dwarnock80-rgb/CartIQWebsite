@@ -18,6 +18,7 @@ const tools = [
   { icon: Calculator, title: 'Grocery savings calculator', copy: 'Explore an illustrative weekly, monthly and annual reduction.', path: '/grocery-savings-calculator' },
   { icon: Scale, title: 'Unit price calculator', copy: 'Compare compatible pack sizes using price per 100g, 100ml or item.', path: '/unit-price-calculator' },
   { icon: WalletCards, title: 'Grocery budget calculator', copy: 'Convert weekly or monthly budgets and see remaining spend or overspend.', path: '/grocery-budget-calculator' },
+  { icon: LineChart, title: 'Personal food inflation calculator', copy: 'Compare the cost of the same basket at two points in time.', path: '/personal-food-inflation-calculator' },
 ];
 
 const HomePage = () => {
@@ -67,13 +68,23 @@ const HomePage = () => {
       <section className="py-16 lg:py-20" aria-labelledby="free-tools-heading">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-9 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-            <div className="max-w-3xl"><h2 id="free-tools-heading" className="mb-3 text-3xl font-bold sm:text-4xl">Useful now, while CartIQ is in development</h2><p className="text-lg text-muted-foreground">Three free calculators. No account, no email gate and no data sent anywhere.</p></div>
+            <div className="max-w-3xl"><h2 id="free-tools-heading" className="mb-3 text-3xl font-bold sm:text-4xl">Useful now, while CartIQ is in development</h2><p className="text-lg text-muted-foreground">Four free calculators. No account, no email gate and no data sent anywhere.</p></div>
             <Link className="nav-link font-semibold" to="/tools">View all free tools →</Link>
           </div>
-          <div className="grid gap-5 lg:grid-cols-3">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {tools.map(({ icon: Icon, title, copy, path }) => (
               <Link key={path} className="glass-panel group p-6 transition-colors hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" to={path}><Icon className="mb-4 h-7 w-7 text-mint" aria-hidden="true" /><h3 className="mb-2 text-xl font-semibold group-hover:text-mint">{title}</h3><p className="text-sm leading-relaxed text-muted-foreground">{copy}</p></Link>
             ))}
+          </div>
+        </div>
+      </section>
+      <section className="py-12" aria-labelledby="blog-heading">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-6 flex flex-wrap items-end justify-between gap-4"><div><h2 id="blog-heading" className="mb-2 text-3xl font-bold">Grocery insights and advice</h2><p className="text-muted-foreground">Practical UK guides to grocery spending, savings and supermarket prices.</p></div><a className="nav-link font-semibold" href="/blog/">Read all articles →</a></div>
+          <div className="grid gap-4 sm:grid-cols-3">
+            <a className="glass-panel p-5 font-semibold hover:text-mint" href="/blog/average-grocery-spend-uk/">Average weekly grocery spend in the UK</a>
+            <a className="glass-panel p-5 font-semibold hover:text-mint" href="/blog/cheapest-supermarket-for-your-basket/">Why the cheapest supermarket is different for everyone</a>
+            <a className="glass-panel p-5 font-semibold hover:text-mint" href="/blog/grocery-budget-2027/">How to set a realistic grocery budget for 2027</a>
           </div>
         </div>
       </section>

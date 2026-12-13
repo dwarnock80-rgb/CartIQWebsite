@@ -95,3 +95,13 @@ export const calculateBudget = (budget, spend, period) => {
     status: difference >= 0 ? 'remaining' : 'overspend',
   };
 };
+
+export const calculateFoodInflation = (earlier, later) => {
+  if (!Number.isFinite(earlier) || earlier <= 0 || !Number.isFinite(later) || later < 0) {
+    throw new Error('Enter an earlier cost greater than zero and a non-negative later cost.');
+  }
+  const difference = later - earlier;
+  const percent = (difference / earlier) * 100;
+  if (!Number.isFinite(percent)) throw new Error('The amounts are too large or too small to compare.');
+  return { difference, percent };
+};
