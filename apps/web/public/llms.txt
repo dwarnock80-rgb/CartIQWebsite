@@ -1,0 +1,11 @@
+# CartIQ
+
+CartIQ is a UK-first consumer grocery insights app in development. The public site and free calculators do not claim that the app is available.
+
+## Pages
+
+- [CartIQ home](/): Product overview, planned grocery insights and waiting-list signup.
+- [Free grocery tools](/tools): Hub for three browser-based calculators with no account required.
+- [Grocery savings calculator](/grocery-savings-calculator): Illustrative weekly, monthly and annual reduction calculator.
+- [Unit price calculator](/unit-price-calculator): Compatible pack comparison by price per 100g, 100ml or item.
+- [Grocery budget calculator](/grocery-budget-calculator): Weekly and monthly grocery budget conversion and comparison.
