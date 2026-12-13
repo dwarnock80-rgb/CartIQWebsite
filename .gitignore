@@ -1,0 +1,8 @@
+/Users/danielwarnock/.zprofile:1: no such file or directory: /opt/homebrew/bin/brew
+node_modules/
+dist/
+*.zip
+.hostinger/
+.DS_Store
+.env
+.env.*
