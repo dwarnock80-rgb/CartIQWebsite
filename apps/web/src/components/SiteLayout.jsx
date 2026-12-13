@@ -22,6 +22,7 @@ const SiteLayout = ({ children }) => (
         <nav aria-label="Primary navigation" className="flex flex-wrap items-center justify-end gap-x-5 gap-y-3 text-sm font-medium">
           <Link className="nav-link" to="/">Home</Link>
           <Link className="nav-link" to="/tools">Tools</Link>
+          <a className="nav-link" href="/blog/">Blog</a>
           <Link className="rounded-md bg-primary px-4 py-2 text-[hsl(var(--primary-foreground))] transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background" to="/#waiting-list">
             Join waiting list
           </Link>
@@ -36,6 +37,7 @@ const SiteLayout = ({ children }) => (
         <nav aria-label="Footer navigation" className="flex flex-wrap justify-center gap-5 text-sm">
           <Link className="nav-link" to="/">Home</Link>
           <Link className="nav-link" to="/tools">Free tools</Link>
+          <a className="nav-link" href="/blog/">Blog</a>
           <Link className="nav-link" to="/#waiting-list">Join waiting list</Link>
         </nav>
         <p className="text-xs text-muted-foreground">© 2026 CartIQ. All rights reserved.</p>

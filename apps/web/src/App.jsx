@@ -7,6 +7,7 @@ import ToolsPage from './pages/ToolsPage';
 import GrocerySavingsCalculator from './pages/GrocerySavingsCalculator';
 import UnitPriceCalculator from './pages/UnitPriceCalculator';
 import GroceryBudgetCalculator from './pages/GroceryBudgetCalculator';
+import PersonalFoodInflationCalculator from './pages/PersonalFoodInflationCalculator';
 import NotFoundPage from './pages/NotFoundPage';
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
                     <Route path="/grocery-savings-calculator" element={<GrocerySavingsCalculator />} />
                     <Route path="/unit-price-calculator" element={<UnitPriceCalculator />} />
                     <Route path="/grocery-budget-calculator" element={<GroceryBudgetCalculator />} />
+                    <Route path="/personal-food-inflation-calculator" element={<PersonalFoodInflationCalculator />} />
                     <Route path="*" element={<NotFoundPage />} />
                 </Routes>
             </SiteLayout>

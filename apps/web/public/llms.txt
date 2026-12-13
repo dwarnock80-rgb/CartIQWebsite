@@ -9,3 +9,5 @@ CartIQ is a UK-first consumer grocery insights app in development. The public si
 - [Grocery savings calculator](/grocery-savings-calculator): Illustrative weekly, monthly and annual reduction calculator.
 - [Unit price calculator](/unit-price-calculator): Compatible pack comparison by price per 100g, 100ml or item.
 - [Grocery budget calculator](/grocery-budget-calculator): Weekly and monthly grocery budget conversion and comparison.
+
+- [Personal food inflation calculator](https://cartiq.tech/personal-food-inflation-calculator): Compare the cost of the same basket at two points in time.
