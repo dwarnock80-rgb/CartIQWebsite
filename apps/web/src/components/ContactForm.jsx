@@ -62,7 +62,7 @@ const ContactForm = () => {
         name: formData.name,
         email: formData.email,
         help_needed: formData.help_needed,
-        message: `Selected interest: ${selectedLabel}` // Populating required field from legacy schema
+        message: `Selected interest: ${selectedLabel} | Launch and early-access email consent v1 (2026-12-31)` // Populating required field from legacy schema
       }, { $autoCancel: false });
 
       setIsSuccess(true);
@@ -185,6 +185,11 @@ const ContactForm = () => {
                   )}
                   
                   <div className="pt-2 space-y-4">
+                    <p className="text-sm text-muted-foreground">
+                      By joining, you agree to emails from CartIQ about launch and possible early access.
+                      You can unsubscribe at any time by replying or emailing <a className="underline" href="mailto:Info@cartiq.tech">Info@cartiq.tech</a>.
+                      See our <a className="underline" href="/privacy-policy/#website" target="_blank" rel="noopener noreferrer">privacy policy (opens in a new tab)</a>.
+                    </p>
                     <Button 
                       type="submit" 
                       className="w-full bg-primary text-accent-foreground hover:bg-primary/90 h-12 font-semibold transition-all duration-200 active:scale-[0.98]"
@@ -200,9 +205,7 @@ const ContactForm = () => {
                       )}
                     </Button>
                     
-                    <p className="text-xs text-muted-foreground text-center">
-                      We'll use your details only for CartIQ launch and optional early-access updates. We won't add you to a newsletter without separate consent.
-                    </p>
+
                   </div>
                 </form>
               )}

@@ -39,6 +39,8 @@ const SiteLayout = ({ children }) => (
           <Link className="nav-link" to="/tools">Free tools</Link>
           <a className="nav-link" href="/blog/">Blog</a>
           <Link className="nav-link" to="/#waiting-list">Join waiting list</Link>
+          <a className="nav-link" href="/privacy-policy/">Privacy policy</a>
+          <a className="nav-link" href="/data-use-agreement/">Data use agreement</a>
         </nav>
         <p className="text-xs text-muted-foreground">© 2026 CartIQ. All rights reserved.</p>
       </div>
