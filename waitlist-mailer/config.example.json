@@ -1,0 +1,6 @@
+{
+  "pbIdentity": "waitlist-mailer@example.invalid",
+  "pbRecordId": "REPLACEWITHID",
+  "pbPassword": "REPLACE_WITH_DEDICATED_POCKETBASE_PASSWORD",
+  "smtpPassword": "REPLACE_WITH_CARTIQ_MAILBOX_PASSWORD"
+}
